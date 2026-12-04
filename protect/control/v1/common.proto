@@ -352,6 +352,9 @@ message ZoneNetworkRoute {
   uint32 protocol = 8;
   uint32 kind = 9;
   string pref_source = 10;
+  // Route MTU (RTAX_MTU), which e.g. CNIs might set below the link MTU to leave room
+  // for tunnel encapsulation. Zero means the route has no MTU of its own.
+  uint32 mtu = 11;
 }
 
 // Represents a command like
