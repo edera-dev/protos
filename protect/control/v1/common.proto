@@ -822,6 +822,7 @@ enum OciImageFormat {
   OCI_IMAGE_FORMAT_EROFS = 2;
   OCI_IMAGE_FORMAT_TAR = 3;
   OCI_IMAGE_FORMAT_DIRECTORY = 4;
+  OCI_IMAGE_FORMAT_LAYERS_SQUASHFS = 5;
 }
 
 message OciImageProgress {
