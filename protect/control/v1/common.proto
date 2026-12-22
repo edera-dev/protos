@@ -477,6 +477,7 @@ message WorkloadSpec {
   repeated WorkloadPciDeviceSpec pci_devices = 13;
   ObjectCapabilitySpec object_capabilities = 14;
   repeated WorkloadVolumeMount volume_mounts = 15;
+  bool needs_layers_output = 16;
 }
 
 // Object-capability grants for a workload. Privilege is reached by connecting
